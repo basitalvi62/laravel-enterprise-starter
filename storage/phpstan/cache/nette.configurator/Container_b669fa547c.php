@@ -8,7 +8,7 @@
 
 declare(strict_types=1);
 
-class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
+class Container_b669fa547c extends _PHPStan_02959ca10\Nette\DI\Container
 {
 	protected $tags = [
 		'phpstan.broker.allowedSubTypesClassReflectionExtension' => ['017' => true, '018' => true],
@@ -5910,7 +5910,7 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_dcfdb932ea $container)
+			public function __construct(Container_b669fa547c $container)
 			{
 				$this->container = $container;
 			}
@@ -5958,7 +5958,7 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_dcfdb932ea $container)
+			public function __construct(Container_b669fa547c $container)
 			{
 				$this->container = $container;
 			}
@@ -6016,7 +6016,7 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_dcfdb932ea $container)
+			public function __construct(Container_b669fa547c $container)
 			{
 				$this->container = $container;
 			}
@@ -6083,7 +6083,7 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_dcfdb932ea $container)
+			public function __construct(Container_b669fa547c $container)
 			{
 				$this->container = $container;
 			}
@@ -6103,7 +6103,7 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_dcfdb932ea $container)
+			public function __construct(Container_b669fa547c $container)
 			{
 				$this->container = $container;
 			}
@@ -6128,7 +6128,7 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_dcfdb932ea $container)
+			public function __construct(Container_b669fa547c $container)
 			{
 				$this->container = $container;
 			}
@@ -6148,7 +6148,7 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_dcfdb932ea $container)
+			public function __construct(Container_b669fa547c $container)
 			{
 				$this->container = $container;
 			}
@@ -6168,7 +6168,7 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_dcfdb932ea $container)
+			public function __construct(Container_b669fa547c $container)
 			{
 				$this->container = $container;
 			}
@@ -9637,7 +9637,7 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 	}
 
 
-	public function createServiceContainer(): Container_dcfdb932ea
+	public function createServiceContainer(): Container_b669fa547c
 	{
 		return $this;
 	}
@@ -10288,57 +10288,14 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 			'usedLevel' => '5',
 			'cliAutoloadFile' => null,
 			'env' => [
-				'APP_DEBUG' => 'true',
-				'APP_ENV' => 'local',
-				'APP_FAKER_LOCALE' => 'en_US',
-				'APP_FALLBACK_LOCALE' => 'en',
-				'APP_KEY' => 'base64:n9G1gcrLGWrLnvNG6EEZCzIaATUNCi+SOudgZf4lEqM=',
-				'APP_LOCALE' => 'en',
-				'APP_MAINTENANCE_DRIVER' => 'file',
-				'APP_NAME' => 'Laravel',
-				'APP_URL' => 'http://localhost',
-				'AWS_ACCESS_KEY_ID' => '',
-				'AWS_BUCKET' => '',
-				'AWS_DEFAULT_REGION' => 'us-east-1',
-				'AWS_SECRET_ACCESS_KEY' => '',
-				'AWS_USE_PATH_STYLE_ENDPOINT' => 'false',
-				'BCRYPT_ROUNDS' => '12',
 				'BIN_TARGET' => 'D:\laravel-enterprise-starter\vendor\bin\/phpstan',
-				'BROADCAST_CONNECTION' => 'log',
-				'CACHE_STORE' => 'database',
 				'COLUMNS' => '120',
 				'COMPOSER_BINARY' => 'C:\ProgramData\ComposerSetup\bin\composer.phar',
 				'COMPOSER_RUNTIME_BIN_DIR' => 'D:\laravel-enterprise-starter\vendor\bin\\',
-				'DB_CONNECTION' => 'sqlite',
-				'FILESYSTEM_DISK' => 'local',
 				'LINES' => '33',
-				'LOG_CHANNEL' => 'stack',
-				'LOG_DEPRECATIONS_CHANNEL' => 'null',
-				'LOG_LEVEL' => 'debug',
-				'LOG_STACK' => 'single',
-				'MAIL_FROM_ADDRESS' => 'hello@example.com',
-				'MAIL_FROM_NAME' => 'Laravel',
-				'MAIL_HOST' => '127.0.0.1',
-				'MAIL_MAILER' => 'log',
-				'MAIL_PASSWORD' => 'null',
-				'MAIL_PORT' => '2525',
-				'MAIL_SCHEME' => 'null',
-				'MAIL_USERNAME' => 'null',
-				'MEMCACHED_HOST' => '127.0.0.1',
-				'PHPRC' => 'C:\Users\Ahmad\AppData\Local\Temp\pno6901.tmp',
+				'PHPRC' => 'C:\Users\Ahmad\AppData\Local\Temp\q347BF6.tmp',
 				'PHPSTAN_ORIGINAL_INIS' => 'C:\wamp64\bin\php\php8.4.0\php.ini',
-				'PHP_CLI_SERVER_WORKERS' => '4',
 				'PHP_INI_SCAN_DIR' => '',
-				'QUEUE_CONNECTION' => 'database',
-				'REDIS_CLIENT' => 'phpredis',
-				'REDIS_HOST' => '127.0.0.1',
-				'REDIS_PASSWORD' => 'null',
-				'REDIS_PORT' => '6379',
-				'SESSION_DOMAIN' => 'null',
-				'SESSION_DRIVER' => 'database',
-				'SESSION_ENCRYPT' => 'false',
-				'SESSION_LIFETIME' => '120',
-				'SESSION_PATH' => '/',
 				'SHELL_VERBOSITY' => '0',
 				'GIT_TERMINAL_PROMPT' => '0',
 				'LANGUAGE' => 'C',
@@ -10403,14 +10360,13 @@ class Container_dcfdb932ea extends _PHPStan_02959ca10\Nette\DI\Container
 				'USERDOMAIN_ROAMINGPROFILE' => 'SB-00020',
 				'USERNAME' => 'Ahmad',
 				'USERPROFILE' => 'C:\Users\Ahmad',
-				'VITE_APP_NAME' => 'Laravel',
 				'WEBIDE_VM_OPTIONS' => 'C:\jetbra\vmoptions\webide.vmoptions',
 				'WEBSTORM_VM_OPTIONS' => 'C:\jetbra\vmoptions\webstorm.vmoptions',
 				'windir' => 'C:\WINDOWS',
 				'WSLENV' => 'WT_SESSION:WT_PROFILE_ID:',
 				'WT_PROFILE_ID' => '{621d5698-546e-417a-b8e0-17fe3ee2e620}',
 				'WT_SESSION' => '95fb0288-d847-4fe4-a4c8-fdb6ab48e978',
-				'XDEBUG_HANDLER_SETTINGS' => 'C:\Users\Ahmad\AppData\Local\Temp\pno6901.tmp|0|*|*|C:\wamp64\bin\php\php8.4.0\php.ini|3.5.0',
+				'XDEBUG_HANDLER_SETTINGS' => 'C:\Users\Ahmad\AppData\Local\Temp\q347BF6.tmp|0|*|*|C:\wamp64\bin\php\php8.4.0\php.ini|3.5.0',
 				'ZES_ENABLE_SYSMAN' => '1',
 			],
 		];
