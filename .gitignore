@@ -21,3 +21,15 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+
+
+# PHPStan
+/phpstan-result-cache.php
+/storage/phpstan/
+
+# Logs
+*.log
+
+# Environment
+.env.*
+!.env.example
