@@ -2,7 +2,7 @@
 
 // odsl-D:\laravel-enterprise-starter\app\Models\User.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Models\User
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.4-41d800ffd4887c75e66af8eaedc756edce052eb662baae357308c6e364a6c9d2',
+   'variableKey' => 'v2-6.70.0.3-8.4-1bc5961a7bf2b11a0193826ff1af94d14e7338ef896b94d63f70b0e3142dab72',
    'data' => 
   array (
     'locatedSource' => 
@@ -26,8 +26,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'attributes' => 
     array (
     ),
-    'startLine' => 11,
-    'endLine' => 49,
+    'startLine' => 12,
+    'endLine' => 50,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Foundation\\Auth\\User',
@@ -36,8 +36,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     'traitClassNames' => 
     array (
-      0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
-      1 => 'Illuminate\\Notifications\\Notifiable',
+      0 => 'Laravel\\Sanctum\\HasApiTokens',
+      1 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      2 => 'Illuminate\\Notifications\\Notifiable',
     ),
     'immediateConstants' => 
     array (
@@ -56,12 +57,12 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'code' => '[\'name\', \'email\', \'password\']',
           'attributes' => 
           array (
-            'startLine' => 21,
-            'endLine' => 25,
-            'startTokenPos' => 61,
-            'startFilePos' => 501,
-            'endTokenPos' => 72,
-            'endFilePos' => 560,
+            'startLine' => 22,
+            'endLine' => 26,
+            'startTokenPos' => 69,
+            'startFilePos' => 549,
+            'endTokenPos' => 80,
+            'endFilePos' => 608,
           ),
         ),
         'docComment' => '/**
@@ -72,8 +73,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'attributes' => 
         array (
         ),
-        'startLine' => 21,
-        'endLine' => 25,
+        'startLine' => 22,
+        'endLine' => 26,
         'startColumn' => 5,
         'endColumn' => 6,
         'isPromoted' => false,
@@ -95,12 +96,12 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'code' => '[\'password\', \'remember_token\']',
           'attributes' => 
           array (
-            'startLine' => 32,
-            'endLine' => 35,
-            'startTokenPos' => 83,
-            'startFilePos' => 699,
-            'endTokenPos' => 91,
-            'endFilePos' => 751,
+            'startLine' => 33,
+            'endLine' => 36,
+            'startTokenPos' => 91,
+            'startFilePos' => 747,
+            'endTokenPos' => 99,
+            'endFilePos' => 799,
           ),
         ),
         'docComment' => '/**
@@ -111,8 +112,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'attributes' => 
         array (
         ),
-        'startLine' => 32,
-        'endLine' => 35,
+        'startLine' => 33,
+        'endLine' => 36,
         'startColumn' => 5,
         'endColumn' => 6,
         'isPromoted' => false,
@@ -149,8 +150,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  *
  * @return array<string, string>
  */',
-        'startLine' => 42,
-        'endLine' => 48,
+        'startLine' => 43,
+        'endLine' => 49,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

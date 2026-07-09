@@ -20,7 +20,7 @@ return [
   ),
   'composerLocks' => 
   array (
-    'D:/laravel-enterprise-starter/composer.lock' => '37ad85f2e42180f5569d27b1aa597fc8a7925bef3b2da294ef5250a73f737740',
+    'D:/laravel-enterprise-starter/composer.lock' => '4ada5dbcc43f468030e6c33f7997fed29773734b591e3582f88cae8073f30c38',
   ),
   'composerInstalled' => 
   array (
@@ -615,6 +615,18 @@ return [
           array (
           ),
           'dev_requirement' => true,
+        ),
+        'laravel/sanctum' => 
+        array (
+          'pretty_version' => 'v4.3.2',
+          'version' => '4.3.2.0',
+          'reference' => '2a9bccc18e9907808e0018dd15fa643937886b1e',
+          'type' => 'library',
+          'install_path' => 'D:\\laravel-enterprise-starter\\vendor\\composer/../laravel/sanctum',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
         ),
         'laravel/serializable-closure' => 
         array (
@@ -1890,6 +1902,75 @@ return [
 	'unmatchedLineIgnores' => array (
 ),
 	'collectedDataCallback' => static function (): array { return array (
+  'D:\\laravel-enterprise-starter\\app\\Actions\\Auth\\RegisterAction.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Actions\\Auth\\RegisterAction',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Actions\\Auth\\RegisterAction',
+        1 => '__invoke',
+        2 => 'App\\Actions\\Auth\\RegisterAction',
+        3 => 
+        array (
+          0 => 'm' . "\0" . 'app\\services\\authservice' . "\0" . 'register',
+        ),
+      ),
+    ),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Api\\v1\\AuthController.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Http\\Controllers\\Api\\V1\\AuthController',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Requests\\Auth\\RegisterRequest.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Http\\Requests\\Auth\\RegisterRequest',
+        1 => 'authorize',
+        2 => 'App\\Http\\Requests\\Auth\\RegisterRequest',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Resources\\UserResource.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Http\\Resources\\UserResource',
+        1 => 'toArray',
+        2 => 'App\\Http\\Resources\\UserResource',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+  ),
   'D:\\laravel-enterprise-starter\\app\\Models\\User.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
@@ -1908,30 +1989,81 @@ return [
     array (
       0 => 
       array (
-        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
-        1 => 'Illuminate\\Notifications\\Notifiable',
+        0 => 'Laravel\\Sanctum\\HasApiTokens',
+        1 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+        2 => 'Illuminate\\Notifications\\Notifiable',
       ),
     ),
   ),
 ); },
 	'dependencies' => array (
+  'D:\\laravel-enterprise-starter\\app\\Actions\\Auth\\RegisterAction.php' => 
+  array (
+    'fileHash' => '3ec2a94ac22ab0610921ef9f764b03e5807c5864e1189b43ce1a6366c7f40ec4',
+    'dependentFiles' => 
+    array (
+      0 => 'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Api\\v1\\AuthController.php',
+    ),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Api\\v1\\AuthController.php' => 
+  array (
+    'fileHash' => 'bcc825907eec81539025e45dfa83ee531740a257464d5f85c26dd36f35bb601d',
+    'dependentFiles' => 
+    array (
+    ),
+  ),
   'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Controller.php' => 
   array (
     'fileHash' => '25d1c1ef8e6cc8a376553faacfba2b07d9dfaee9bdbb84f14f77517580e9deb1',
     'dependentFiles' => 
     array (
+      0 => 'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Api\\v1\\AuthController.php',
+    ),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Requests\\Auth\\RegisterRequest.php' => 
+  array (
+    'fileHash' => '737cacbb1f79ceb3d2d7ad20d7f8d68c72b1b9ef222779c8a1737bd382fea60f',
+    'dependentFiles' => 
+    array (
+      0 => 'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Api\\v1\\AuthController.php',
+    ),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Resources\\UserResource.php' => 
+  array (
+    'fileHash' => 'cb1cbcc2d36fec6250607308d4d51f2cc1e9157d86ec804aa4e7009d8d37b599',
+    'dependentFiles' => 
+    array (
+      0 => 'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Api\\v1\\AuthController.php',
     ),
   ),
   'D:\\laravel-enterprise-starter\\app\\Models\\User.php' => 
   array (
-    'fileHash' => '41d800ffd4887c75e66af8eaedc756edce052eb662baae357308c6e364a6c9d2',
+    'fileHash' => '1bc5961a7bf2b11a0193826ff1af94d14e7338ef896b94d63f70b0e3142dab72',
     'dependentFiles' => 
     array (
+      0 => 'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Api\\v1\\AuthController.php',
+      1 => 'D:\\laravel-enterprise-starter\\app\\Http\\Resources\\UserResource.php',
+      2 => 'D:\\laravel-enterprise-starter\\app\\Services\\AuthService.php',
     ),
   ),
   'D:\\laravel-enterprise-starter\\app\\Providers\\AppServiceProvider.php' => 
   array (
     'fileHash' => 'caf306ef6a25a547bbb7edd5508a39b51c365083eb6dd58378cf2242018e94c7',
+    'dependentFiles' => 
+    array (
+    ),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Services\\AuthService.php' => 
+  array (
+    'fileHash' => '7ff2623a024657750d6b44623dec1d0b2ae0736b6e0bfbdf6cc1591e9a34b3d5',
+    'dependentFiles' => 
+    array (
+      0 => 'D:\\laravel-enterprise-starter\\app\\Actions\\Auth\\RegisterAction.php',
+    ),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Support\\ApiResponse.php' => 
+  array (
+    'fileHash' => 'b73f40fbbcce6f87adfd33a35819aff8cb7b459e5fc1639378d12d7959549561',
     'dependentFiles' => 
     array (
     ),
@@ -1944,13 +2076,219 @@ return [
   'D:\\laravel-enterprise-starter\\app\\Models\\User.php' => 
   array (
     0 => 'laravel/framework',
+    1 => 'laravel/sanctum',
   ),
   'D:\\laravel-enterprise-starter\\app\\Providers\\AppServiceProvider.php' => 
   array (
     0 => 'laravel/framework',
   ),
+  'D:\\laravel-enterprise-starter\\app\\Support\\ApiResponse.php' => 
+  array (
+    0 => 'symfony/http-foundation',
+    1 => 'laravel/framework',
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Actions\\Auth\\RegisterAction.php' => 
+  array (
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Requests\\Auth\\RegisterRequest.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Services\\AuthService.php' => 
+  array (
+    0 => 'laravel/sanctum',
+    1 => 'laravel/framework',
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Resources\\UserResource.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+    2 => 'laravel/sanctum',
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Api\\v1\\AuthController.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+  ),
 ),
 	'exportedNodesCallback' => static function (): array { return array (
+  'D:\\laravel-enterprise-starter\\app\\Actions\\Auth\\RegisterAction.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Actions\\Auth\\RegisterAction',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'authService',
+               'type' => 'App\\Services\\AuthService',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 4,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__invoke',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'data',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Api\\v1\\AuthController.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Controllers\\Api\\V1\\AuthController',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => 'App\\Http\\Controllers\\Controller',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'registerAction',
+               'type' => 'App\\Actions\\Auth\\RegisterAction',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 68,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'register',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\JsonResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'App\\Http\\Requests\\Auth\\RegisterRequest',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
   'D:\\laravel-enterprise-starter\\app\\Http\\Controllers\\Controller.php' => 
   array (
     0 => 
@@ -1977,6 +2315,189 @@ return [
       ),
     )),
   ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Requests\\Auth\\RegisterRequest.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Requests\\Auth\\RegisterRequest',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'Illuminate\\Foundation\\Http\\FormRequest',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'authorize',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Determine if the user is authorized to make this request.
+     */',
+             'namespace' => 'App\\Http\\Requests\\Auth',
+             'uses' => 
+            array (
+              'validationrule' => 'Illuminate\\Contracts\\Validation\\ValidationRule',
+              'formrequest' => 'Illuminate\\Foundation\\Http\\FormRequest',
+              'password' => 'Illuminate\\Validation\\Rules\\Password',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'rules',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Get the validation rules that apply to the request.
+     *
+     * @return array<string, ValidationRule|array<mixed>|string>
+     */',
+             'namespace' => 'App\\Http\\Requests\\Auth',
+             'uses' => 
+            array (
+              'validationrule' => 'Illuminate\\Contracts\\Validation\\ValidationRule',
+              'formrequest' => 'Illuminate\\Foundation\\Http\\FormRequest',
+              'password' => 'Illuminate\\Validation\\Rules\\Password',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Http\\Resources\\UserResource.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Resources\\UserResource',
+       'phpDoc' => 
+      \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+         'phpDocString' => '/**
+ * @mixin User
+ */',
+         'namespace' => 'App\\Http\\Resources',
+         'uses' => 
+        array (
+          'user' => 'App\\Models\\User',
+          'request' => 'Illuminate\\Http\\Request',
+          'jsonresource' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
+        ),
+         'constUses' => 
+        array (
+        ),
+      )),
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'toArray',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Transform the resource into an array.
+     *
+     * @return array<string, mixed>
+     */',
+             'namespace' => 'App\\Http\\Resources',
+             'uses' => 
+            array (
+              'user' => 'App\\Models\\User',
+              'request' => 'Illuminate\\Http\\Request',
+              'jsonresource' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
   'D:\\laravel-enterprise-starter\\app\\Models\\User.php' => 
   array (
     0 => 
@@ -1991,8 +2512,9 @@ return [
       ),
        'usedTraits' => 
       array (
-        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
-        1 => 'Illuminate\\Notifications\\Notifiable',
+        0 => 'Laravel\\Sanctum\\HasApiTokens',
+        1 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+        2 => 'Illuminate\\Notifications\\Notifiable',
       ),
        'traitUseAdaptations' => 
       array (
@@ -2019,6 +2541,7 @@ return [
               'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
               'authenticatable' => 'Illuminate\\Foundation\\Auth\\User',
               'notifiable' => 'Illuminate\\Notifications\\Notifiable',
+              'hasapitokens' => 'Laravel\\Sanctum\\HasApiTokens',
             ),
              'constUses' => 
             array (
@@ -2062,6 +2585,7 @@ return [
               'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
               'authenticatable' => 'Illuminate\\Foundation\\Auth\\User',
               'notifiable' => 'Illuminate\\Notifications\\Notifiable',
+              'hasapitokens' => 'Laravel\\Sanctum\\HasApiTokens',
             ),
              'constUses' => 
             array (
@@ -2102,6 +2626,7 @@ return [
               'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
               'authenticatable' => 'Illuminate\\Foundation\\Auth\\User',
               'notifiable' => 'Illuminate\\Notifications\\Notifiable',
+              'hasapitokens' => 'Laravel\\Sanctum\\HasApiTokens',
             ),
              'constUses' => 
             array (
@@ -2204,6 +2729,203 @@ return [
            'returnType' => 'void',
            'parameters' => 
           array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Services\\AuthService.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Services\\AuthService',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'register',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'data',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  'D:\\laravel-enterprise-starter\\app\\Support\\ApiResponse.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Support\\ApiResponse',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'success',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => true,
+           'returnType' => 'Illuminate\\Http\\JsonResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'data',
+               'type' => '?mixed',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'message',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'status',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'error',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => true,
+           'returnType' => 'Illuminate\\Http\\JsonResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'message',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'status',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'errors',
+               'type' => '?mixed',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
           ),
            'attributes' => 
           array (

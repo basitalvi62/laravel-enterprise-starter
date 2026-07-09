@@ -16,6 +16,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'authenticatable' => 'Illuminate\\Foundation\\Auth\\User',
           'notifiable' => 'Illuminate\\Notifications\\Notifiable',
+          'hasapitokens' => 'Laravel\\Sanctum\\HasApiTokens',
         ),
          'className' => 'App\\Models\\User',
          'functionName' => NULL,
@@ -32,6 +33,679 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         ),
          'typeAliasClassName' => NULL,
          'traitData' => NULL,
+      )),
+      'd0ad30c8f34572117eca9ef23bec7e5d' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'Laravel\\Sanctum',
+         'uses' => 
+        array (
+          'datetimeinterface' => 'DateTimeInterface',
+          'str' => 'Illuminate\\Support\\Str',
+        ),
+         'className' => 'App\\Models\\User',
+         'functionName' => NULL,
+         'templatePhpDocNodes' => 
+        array (
+          'TToken' => 
+          array (
+            0 => '@template',
+            1 => 
+            \PHPStan\PhpDocParser\Ast\PhpDoc\TemplateTagValueNode::__set_state(array(
+               'name' => 'TToken',
+               'bound' => 
+              \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                 'name' => '\\Laravel\\Sanctum\\Contracts\\HasAbilities',
+                 'attributes' => 
+                array (
+                  'startLine' => 2,
+                  'endLine' => 2,
+                ),
+              )),
+               'default' => 
+              \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                 'name' => '\\Laravel\\Sanctum\\PersonalAccessToken',
+                 'attributes' => 
+                array (
+                  'startLine' => 2,
+                  'endLine' => 2,
+                ),
+              )),
+               'lowerBound' => NULL,
+               'description' => '',
+               'attributes' => 
+              array (
+                'startLine' => 2,
+                'endLine' => 2,
+              ),
+            )),
+          ),
+        ),
+         'parent' => NULL,
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+         'traitData' => 
+        array (
+          0 => 'D:\\laravel-enterprise-starter\\app\\Models\\User.php',
+          1 => 'App\\Models\\User',
+          2 => 'Laravel\\Sanctum\\HasApiTokens',
+          3 => NULL,
+          4 => '/** @use HasFactory<UserFactory> */',
+        ),
+      )),
+      'dc9f5a0f66b27e5c994ee712831a6a61' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'Laravel\\Sanctum',
+         'uses' => 
+        array (
+          'datetimeinterface' => 'DateTimeInterface',
+          'str' => 'Illuminate\\Support\\Str',
+        ),
+         'className' => 'App\\Models\\User',
+         'functionName' => 'tokens',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'Laravel\\Sanctum',
+           'uses' => 
+          array (
+            'datetimeinterface' => 'DateTimeInterface',
+            'str' => 'Illuminate\\Support\\Str',
+          ),
+           'className' => 'App\\Models\\User',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+            'TToken' => 
+            array (
+              0 => '@template',
+              1 => 
+              \PHPStan\PhpDocParser\Ast\PhpDoc\TemplateTagValueNode::__set_state(array(
+                 'name' => 'TToken',
+                 'bound' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\Contracts\\HasAbilities',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'default' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\PersonalAccessToken',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'lowerBound' => NULL,
+                 'description' => '',
+                 'attributes' => 
+                array (
+                  'startLine' => 2,
+                  'endLine' => 2,
+                ),
+              )),
+            ),
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+         'traitData' => 
+        array (
+          0 => 'D:\\laravel-enterprise-starter\\app\\Models\\User.php',
+          1 => 'App\\Models\\User',
+          2 => 'Laravel\\Sanctum\\HasApiTokens',
+          3 => NULL,
+          4 => '/** @use HasFactory<UserFactory> */',
+        ),
+      )),
+      '2975bf8c7307fe83db62d83fa4377fe4' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'Laravel\\Sanctum',
+         'uses' => 
+        array (
+          'datetimeinterface' => 'DateTimeInterface',
+          'str' => 'Illuminate\\Support\\Str',
+        ),
+         'className' => 'App\\Models\\User',
+         'functionName' => 'tokenCan',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'Laravel\\Sanctum',
+           'uses' => 
+          array (
+            'datetimeinterface' => 'DateTimeInterface',
+            'str' => 'Illuminate\\Support\\Str',
+          ),
+           'className' => 'App\\Models\\User',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+            'TToken' => 
+            array (
+              0 => '@template',
+              1 => 
+              \PHPStan\PhpDocParser\Ast\PhpDoc\TemplateTagValueNode::__set_state(array(
+                 'name' => 'TToken',
+                 'bound' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\Contracts\\HasAbilities',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'default' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\PersonalAccessToken',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'lowerBound' => NULL,
+                 'description' => '',
+                 'attributes' => 
+                array (
+                  'startLine' => 2,
+                  'endLine' => 2,
+                ),
+              )),
+            ),
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+         'traitData' => 
+        array (
+          0 => 'D:\\laravel-enterprise-starter\\app\\Models\\User.php',
+          1 => 'App\\Models\\User',
+          2 => 'Laravel\\Sanctum\\HasApiTokens',
+          3 => NULL,
+          4 => '/** @use HasFactory<UserFactory> */',
+        ),
+      )),
+      '7f6ecec11b1a52c54a24155d1cab5079' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'Laravel\\Sanctum',
+         'uses' => 
+        array (
+          'datetimeinterface' => 'DateTimeInterface',
+          'str' => 'Illuminate\\Support\\Str',
+        ),
+         'className' => 'App\\Models\\User',
+         'functionName' => 'tokenCant',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'Laravel\\Sanctum',
+           'uses' => 
+          array (
+            'datetimeinterface' => 'DateTimeInterface',
+            'str' => 'Illuminate\\Support\\Str',
+          ),
+           'className' => 'App\\Models\\User',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+            'TToken' => 
+            array (
+              0 => '@template',
+              1 => 
+              \PHPStan\PhpDocParser\Ast\PhpDoc\TemplateTagValueNode::__set_state(array(
+                 'name' => 'TToken',
+                 'bound' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\Contracts\\HasAbilities',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'default' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\PersonalAccessToken',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'lowerBound' => NULL,
+                 'description' => '',
+                 'attributes' => 
+                array (
+                  'startLine' => 2,
+                  'endLine' => 2,
+                ),
+              )),
+            ),
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+         'traitData' => 
+        array (
+          0 => 'D:\\laravel-enterprise-starter\\app\\Models\\User.php',
+          1 => 'App\\Models\\User',
+          2 => 'Laravel\\Sanctum\\HasApiTokens',
+          3 => NULL,
+          4 => '/** @use HasFactory<UserFactory> */',
+        ),
+      )),
+      '69f0db138c67fc97d57af86eef9ce7ff' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'Laravel\\Sanctum',
+         'uses' => 
+        array (
+          'datetimeinterface' => 'DateTimeInterface',
+          'str' => 'Illuminate\\Support\\Str',
+        ),
+         'className' => 'App\\Models\\User',
+         'functionName' => 'createToken',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'Laravel\\Sanctum',
+           'uses' => 
+          array (
+            'datetimeinterface' => 'DateTimeInterface',
+            'str' => 'Illuminate\\Support\\Str',
+          ),
+           'className' => 'App\\Models\\User',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+            'TToken' => 
+            array (
+              0 => '@template',
+              1 => 
+              \PHPStan\PhpDocParser\Ast\PhpDoc\TemplateTagValueNode::__set_state(array(
+                 'name' => 'TToken',
+                 'bound' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\Contracts\\HasAbilities',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'default' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\PersonalAccessToken',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'lowerBound' => NULL,
+                 'description' => '',
+                 'attributes' => 
+                array (
+                  'startLine' => 2,
+                  'endLine' => 2,
+                ),
+              )),
+            ),
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+         'traitData' => 
+        array (
+          0 => 'D:\\laravel-enterprise-starter\\app\\Models\\User.php',
+          1 => 'App\\Models\\User',
+          2 => 'Laravel\\Sanctum\\HasApiTokens',
+          3 => NULL,
+          4 => '/** @use HasFactory<UserFactory> */',
+        ),
+      )),
+      'f6f721aef7ce2406a191aa34107d17a1' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'Laravel\\Sanctum',
+         'uses' => 
+        array (
+          'datetimeinterface' => 'DateTimeInterface',
+          'str' => 'Illuminate\\Support\\Str',
+        ),
+         'className' => 'App\\Models\\User',
+         'functionName' => 'generateTokenString',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'Laravel\\Sanctum',
+           'uses' => 
+          array (
+            'datetimeinterface' => 'DateTimeInterface',
+            'str' => 'Illuminate\\Support\\Str',
+          ),
+           'className' => 'App\\Models\\User',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+            'TToken' => 
+            array (
+              0 => '@template',
+              1 => 
+              \PHPStan\PhpDocParser\Ast\PhpDoc\TemplateTagValueNode::__set_state(array(
+                 'name' => 'TToken',
+                 'bound' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\Contracts\\HasAbilities',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'default' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\PersonalAccessToken',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'lowerBound' => NULL,
+                 'description' => '',
+                 'attributes' => 
+                array (
+                  'startLine' => 2,
+                  'endLine' => 2,
+                ),
+              )),
+            ),
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+         'traitData' => 
+        array (
+          0 => 'D:\\laravel-enterprise-starter\\app\\Models\\User.php',
+          1 => 'App\\Models\\User',
+          2 => 'Laravel\\Sanctum\\HasApiTokens',
+          3 => NULL,
+          4 => '/** @use HasFactory<UserFactory> */',
+        ),
+      )),
+      'd5b245e1d1402221831a0041cb1fc5ea' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'Laravel\\Sanctum',
+         'uses' => 
+        array (
+          'datetimeinterface' => 'DateTimeInterface',
+          'str' => 'Illuminate\\Support\\Str',
+        ),
+         'className' => 'App\\Models\\User',
+         'functionName' => 'currentAccessToken',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'Laravel\\Sanctum',
+           'uses' => 
+          array (
+            'datetimeinterface' => 'DateTimeInterface',
+            'str' => 'Illuminate\\Support\\Str',
+          ),
+           'className' => 'App\\Models\\User',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+            'TToken' => 
+            array (
+              0 => '@template',
+              1 => 
+              \PHPStan\PhpDocParser\Ast\PhpDoc\TemplateTagValueNode::__set_state(array(
+                 'name' => 'TToken',
+                 'bound' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\Contracts\\HasAbilities',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'default' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\PersonalAccessToken',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'lowerBound' => NULL,
+                 'description' => '',
+                 'attributes' => 
+                array (
+                  'startLine' => 2,
+                  'endLine' => 2,
+                ),
+              )),
+            ),
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+         'traitData' => 
+        array (
+          0 => 'D:\\laravel-enterprise-starter\\app\\Models\\User.php',
+          1 => 'App\\Models\\User',
+          2 => 'Laravel\\Sanctum\\HasApiTokens',
+          3 => NULL,
+          4 => '/** @use HasFactory<UserFactory> */',
+        ),
+      )),
+      'b2a532c5244a553df40d9ef39f7d3736' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'Laravel\\Sanctum',
+         'uses' => 
+        array (
+          'datetimeinterface' => 'DateTimeInterface',
+          'str' => 'Illuminate\\Support\\Str',
+        ),
+         'className' => 'App\\Models\\User',
+         'functionName' => 'withAccessToken',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'Laravel\\Sanctum',
+           'uses' => 
+          array (
+            'datetimeinterface' => 'DateTimeInterface',
+            'str' => 'Illuminate\\Support\\Str',
+          ),
+           'className' => 'App\\Models\\User',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+            'TToken' => 
+            array (
+              0 => '@template',
+              1 => 
+              \PHPStan\PhpDocParser\Ast\PhpDoc\TemplateTagValueNode::__set_state(array(
+                 'name' => 'TToken',
+                 'bound' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\Contracts\\HasAbilities',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'default' => 
+                \PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode::__set_state(array(
+                   'name' => '\\Laravel\\Sanctum\\PersonalAccessToken',
+                   'attributes' => 
+                  array (
+                    'startLine' => 2,
+                    'endLine' => 2,
+                  ),
+                )),
+                 'lowerBound' => NULL,
+                 'description' => '',
+                 'attributes' => 
+                array (
+                  'startLine' => 2,
+                  'endLine' => 2,
+                ),
+              )),
+            ),
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => 'Laravel\\Sanctum\\HasApiTokens',
+         'traitData' => 
+        array (
+          0 => 'D:\\laravel-enterprise-starter\\app\\Models\\User.php',
+          1 => 'App\\Models\\User',
+          2 => 'Laravel\\Sanctum\\HasApiTokens',
+          3 => NULL,
+          4 => '/** @use HasFactory<UserFactory> */',
+        ),
       )),
       '79ea16502f926e7496c01e5457da3862' => 
       \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
@@ -597,6 +1271,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'authenticatable' => 'Illuminate\\Foundation\\Auth\\User',
           'notifiable' => 'Illuminate\\Notifications\\Notifiable',
+          'hasapitokens' => 'Laravel\\Sanctum\\HasApiTokens',
         ),
          'className' => 'App\\Models\\User',
          'functionName' => 'casts',
@@ -617,7 +1292,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      'D:\\laravel-enterprise-starter\\app\\Models\\User.php' => '41d800ffd4887c75e66af8eaedc756edce052eb662baae357308c6e364a6c9d2',
+      'D:\\laravel-enterprise-starter\\app\\Models\\User.php' => '1bc5961a7bf2b11a0193826ff1af94d14e7338ef896b94d63f70b0e3142dab72',
+      'D:\\laravel-enterprise-starter\\vendor\\composer\\..\\laravel\\sanctum\\src\\HasApiTokens.php' => '7400600b832dc377ac5f51d051a917775f6efc0d2176a1de7bd7826499ae6509',
       'D:\\laravel-enterprise-starter\\vendor\\composer\\..\\laravel\\framework\\src\\Illuminate\\Database\\Eloquent\\Factories\\HasFactory.php' => 'b6cb2b164e90168e80963a5549541f5f3188a3ec8cfd368bf3611bd94fbd46a7',
       'D:\\laravel-enterprise-starter\\vendor\\composer\\..\\laravel\\framework\\src\\Illuminate\\Notifications\\Notifiable.php' => '573fa9bb96fa392434450c9cd9deb8d4e40a5bb93c140a648267b48dfa0433ac',
       'D:\\laravel-enterprise-starter\\vendor\\composer\\..\\laravel\\framework\\src\\Illuminate\\Notifications\\HasDatabaseNotifications.php' => 'a7a163aa1f98a0ae4cd2135905b6852e29a850beb4296aa72c44c37d22832135',
