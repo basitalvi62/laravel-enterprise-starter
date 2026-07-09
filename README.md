@@ -164,7 +164,7 @@ This project follows these principles:
 ## Authentication
 
 * ✅ Register
-* ⏳ Login
+* ✅ Login
 * ⏳ Logout
 * ⏳ Refresh Token
 * ⏳ Email Verification

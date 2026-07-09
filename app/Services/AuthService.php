@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace App\Services;
 
 use App\Models\User;
+use Illuminate\Auth\AuthenticationException;
+use Illuminate\Support\Facades\Auth;
 
 final class AuthService
 {
@@ -15,6 +17,29 @@ final class AuthService
             'email' => $data['email'],
             'password' => $data['password'],
         ]);
+
+        $token = $user->createToken('auth_token')->plainTextToken;
+
+        return [
+            'user' => $user,
+            'token' => $token,
+        ];
+    }
+
+    /**
+     * @param  array<string, mixed>  $credentials
+     * @return array<string, mixed>
+     *
+     * @throws AuthenticationException
+     */
+    public function login(array $credentials): array
+    {
+        if (! Auth::attempt($credentials)) {
+            throw new AuthenticationException('Invalid credentials.');
+        }
+
+        /** @var User $user */
+        $user = Auth::user();
 
         $token = $user->createToken('auth_token')->plainTextToken;
 
